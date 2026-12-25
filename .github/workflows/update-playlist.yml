@@ -4,7 +4,10 @@ on:
   schedule:
     # Run at minute 0 of every hour — UTC time
     # Bangladesh time (UTC+6): runs at 6:00, 7:00, 8:00, ...
-    - cron: '0 * * * *'
+    - cron: '0 * * * *'        # Default: every hour
+    # - cron: '0 */2 * * *'    # Every 2 hours (saves Actions minutes)
+    # - cron: '0 */6 * * *'    # Every 6 hours
+    # - cron: '*/30 * * * *'   # Every 30 min (may hit rate limits)
   workflow_dispatch:    # Allow manual trigger from Actions tab
   push:
     branches:
