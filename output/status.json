@@ -22,5 +22,5 @@
     "upcoming_verified": "output/playztv_upcoming.m3u",
     "upcoming_all": "output/playztv_upcoming_all.m3u"
   },
-  "github_raw_base": "https://raw.githubusercontent.com/khadembd/playztv-playlist/main/output/"
+  "github_raw_base": "https://raw.githubusercontent.com/shreyash-H/playztv-playlist/tree/main/output/"
 }
