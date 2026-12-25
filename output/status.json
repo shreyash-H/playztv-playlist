@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-25T12:09:21.191367+06:00",
-  "last_updated_unix": 1798178961,
+  "last_updated": "2026-12-25T12:41:58.821649+06:00",
+  "last_updated_unix": 1798180918,
   "api_url": "https://adsaddaa.shop/",
   "app_version": "9",
   "telegram": "https://t.me/playztv",
@@ -12,7 +12,7 @@
   },
   "note": "Events only \u2014 no channels/categories included",
   "verification_rate": "0%",
-  "run_duration_seconds": 1.3,
+  "run_duration_seconds": 1.1,
   "raw_playlist_urls": {
     "hls_only_verified": "output/playztv_hls_only.m3u",
     "hls_only_all": "output/playztv_hls_all.m3u",
@@ -22,5 +22,5 @@
     "upcoming_verified": "output/playztv_upcoming.m3u",
     "upcoming_all": "output/playztv_upcoming_all.m3u"
   },
-  "github_raw_base": "https://raw.githubusercontent.com/shreyash-H/playztv-playlist/tree/main/output/"
+  "github_raw_base": "https://raw.githubusercontent.com/khadembd/playztv-playlist/main/output/"
 }
